@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Joya Energy palette – orange/coral primary */
+:root {
+  --joya-teal-deep: #0a3d46;
+  --joya-teal-soft: #0d5757;
+  --joya-teal-light: #e7f5f4;
+  --joya-orange: #e37051;
+  --joya-orange-hover: #d65f3f;
+  --joya-orange-light: #F6B8A6;
+  --joya-orange-soft: #FCE6DE;
+  --joya-orange-wash: #f7ece9;
+  --joya-success: #22c55e;
+  --joya-blue: #234A63;
+  --joya-blue-dark: #1E3A5F;
+}
